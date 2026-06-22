@@ -1,0 +1,137 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+body{
+  /* background-color: #000e60; */
+  background-color: #53a8ed;
+  /* color: white; */
+  text-align: center;
+}
+.container{
+  height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  
+}
+.game{
+  height: 60vmin;
+  width: 60vmin;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+
+ 
+}
+.box{
+  height: 18vmin;
+  width: 18vmin;
+  border: 10px solid #000e60;
+  font-size: 8vmin;
+  color: crimson;
+  background-color: #53a8ed;
+  transition: transform 0.3s ease-in-out;
+}
+.box:hover{
+  cursor: pointer;
+}
+#reset-btn {
+  position: relative;
+  bottom: 2rem;
+  padding: 1rem;
+  font-size: 1.25rem;
+  border-radius: 1rem;
+  border: none;
+  background-color: rgb(64, 64, 64);
+  color: #fff;
+}
+#new-btn{
+  padding: 1rem;
+  font-size: 1.25rem;
+  border-radius: 1rem;
+  border: none;
+  background-color: rgb(64, 64, 64);
+  color: #fff;
+  
+
+}
+#msg{
+  
+  color: burlywood;
+  font-size: 6vmin;
+  margin: 1rem;
+}
+.msg-container{
+  height: 100vmin;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  flex-direction: column;
+}
+main h1{
+  padding: 1rem;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color: black;
+}
+.hide{
+  display: none;
+}
+#tic1{
+  border-top: none;
+  border-left: none;
+  margin-bottom: -63px;
+  border-bottom: none;
+  border-right: none;
+}
+#tic2{
+  border-top: none;
+  margin-bottom: -63px;
+  border-bottom: none; 
+  
+}
+#tic3{
+  border-top: none;
+  border-right: none;
+  margin-bottom: -63px;
+  border-left: none;
+  border-bottom: none;
+
+}
+#tic4{
+  border-left: none;
+  border-right: none;
+  border-bottom: none;
+}
+#tic5{
+
+  border-bottom: none;
+}
+
+#tic6{
+  border-right: none;
+  border-left: none;
+  border-bottom: none;
+}
+#tic7{
+  border-bottom: none;
+  border-left: none;
+  border-right: none;
+  margin-top: -60px;
+}
+#tic8{
+  border-bottom: none;
+  margin-top: -60px;
+}
+#tic9{
+  border-bottom: none;
+  border-right: none;
+  border-left: none;
+  margin-top: -60px;
+}

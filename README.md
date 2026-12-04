@@ -17,7 +17,7 @@ A simple Tic Tac Toe game built using **HTML, CSS, and JavaScript**.
 
 ## 🚀 Deployment
 
-<a href="https://dev-by-trisha.github.io/Tic-Tac-Toe/">Click Here!</a>
+<a href="https://trrisha68.github.io/Tic-Tac-Toe/">Click Here!</a>
 
 ## 📂 Project
 
